@@ -1,5 +1,3 @@
-# BBCode
-
 ezForum supports BBCode in posts, signatures, and profile biographies. Tag names are case-insensitive. Use matching opening and closing tags, and keep tags properly nested.
 
 ## Text formatting
